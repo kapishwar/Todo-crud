@@ -3,41 +3,56 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
-    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>Document</title>
 </head>
 <body>
-  <header>
-    <h3 class="bg-primary p-5 text-white">TODO FORM</h3>
-  </header>
-<div class="container">
+    
+
+<header class="bg-info p-5 text-uppercase text-bold">
+    <h3>todo form</h3>
+</header>
+
+<div class="container mt-5">
     <div class="row">
-        <div class="col-md-6 mt-5">
-          <div class="card">
+        <div class="col-md-6">
+           <div class="card form-group">
             <div class="card-body">
-             <form id="todoform1">
-                <div class="form-group">
-                    <label for="todoItem">TodoItem</label>
-                <input id="todoinput" type="text " class="form-control" placeholder="Enter Todo">
-                </div>
-                <button class="btn btn-outline-primary btn-block btn-sm">Submit</button>
-            </form>
+
+                <form id="formtodo">
+
+                    <div>
+                        <label for="todo item">Todo Form</label>
+                        <input type="text" class="form-control" id="inputtodo" placeholder="Enter Todo" required>
+                    </div>
+
+                <button id="addtodo" class="btn btn-outline-info btn-block btn-sm mt-4 ">Add Todo</button>
+                <button id="updatetodo" type="button" class="btn btn-outline-info btn-block btn-sm mt-4 d-none ">Update Todo</button>
+
+                </form>
+
             </div>
-          </div>
+           </div>
         </div>
-        <div class="col-md-6 mt-5">
+
+<!--  todo form end            -->
+        <div class="col-md-6">
             <div class="card">
-                <div class="card-body" id="todotempleting">
-                    <ul class="list-group">
-                        <!-- <li class="list-group-item d-flex justify-content-between">
-                            <strong>JavaScript</strong>
-                           <div>
-                             <button class="btn btn-primary btn-outline">Edit</button>
-                            <button class="btn btn-danger btn-outline">Remove</button>
-                           </div>
-                        </li> -->
-                    </ul>
+                <div class="card-body" id="todolist">
+
+                   <!-- <ul class="list-group" ">
+                            <li class="list-group-item d-flex justify-content-between"><strong>css</strong>
+
+                            <div>
+                                <i class="fa-solid fa-pen-to-square fa-2x text-info" role="button"></i>
+                                <i class="fa-solid fa-trash fa-2x text-danger" role="button"></i>
+                            </div>
+
+                           </li>
+                           
+                        </ul> -->
+
                 </div>
             </div>
         </div>
@@ -45,7 +60,30 @@
 </div>
 
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <script src="./assets/js/app.js"></script>
 </body>
 </html>
